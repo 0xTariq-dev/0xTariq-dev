@@ -1,26 +1,22 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Playpen+Sans&size=24&letterSpacing=0px&pause=900&center=true&vCenter=true&width=1000&height=70&lines=Welcome+To+My+Profile;I'm+a+Software+Engineer+graduated+from+ALX+program+powered+by+Holberton+School;Specializing+in+backend+development%2C+with+a+keen+interest+in+web+development+and+AI.;+I+thrive+on+challenges+and+love+to+explore+the+cutting+edge+of+technology.)](https://git.io/typing-svg)
 
+<div align="center">
+
+[About](#about-me) ● [Currently](#currently) ● [Contact](#contact) ● [Tech Stack](#tech-stack) ● [GitHub Stats](#stats)
+</div>
+
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### Contents
-- [About Me](#about-me)
-- [Currently](#currently)
-- [Contact](#contact)
-- [Tech Stack](#tech-stack)
-- [GitHub Stats](#github-stats)
-- [Support My Work](#support-my-work)
-
----
 
 ### About Me
 Backend-focused software engineer with hands-on experience building and shipping real-world systems using Python and Django.<br><br>I’ve worked on enterprise-grade applications involving workflow automation, API integrations, and compliance systems, with a focus on scalable architecture, reliability, and clean code. I’m comfortable owning backend systems end-to-end, from design to deployment, and collaborating across the stack when needed.<br><br>Interested in backend and platform-focused roles, with a preference for remote opportunities.<br><br>Building scalable backend systems that automate complex business workflows.
 
 Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 
-![GitHub Since 2023](https://img.shields.io/badge/GitHub%20Since-2023-24292F?style=plastic&logo=github&logoColor=white)
+![GitHub Since](https://img.shields.io/badge/GitHub%20Since-2023-24292F?style=plastic&logo=github&logoColor=white)
 
 #### Currently
-- Studying the AWS AI Programmer Nanodegree.
+- Studying the IBM AI Engineering.
 - Building a personal assistant agent (in the making).
 
 #### Profile Snapshot
@@ -80,6 +76,6 @@ Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 ### Support My Work
 If you find my work helpful, your support helps me keep building useful projects, sharing knowledge, and occasionally upgrading from debugging mode to coffee mode.
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/buymeacoffee.com/0xTariq) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=plastic&logo=paypal&logoColor=white)](https://paypal.me/Tariq15)
+[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/0xTariq) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=plastic&logo=paypal&logoColor=white)](https://paypal.me/Tariq15)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
