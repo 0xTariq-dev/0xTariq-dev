@@ -29,7 +29,7 @@ Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 ---
 
 ### Contact
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=plastic&logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/tc766eSbmR) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white)](https://linkedin.com/in/tariq-abu-elhamd) [![Quora](https://img.shields.io/badge/Quora-B92B27?style=plastic&logo=quora&logoColor=white)](https://quora.com/profile/Tariq-Mohammed-171) [![X](https://img.shields.io/badge/X-000000?style=plastic&logo=x&logoColor=white)](https://x.com/@Tariq_AbuElhamd) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=plastic&logo=whatsapp&logoColor=white)](https://wa.me/+201033992100)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=plastic&logo=discord&logoColor=white)](https://discord.gg/tc766eSbmR) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=plastic&logo=linkedin&logoColor=white)](https://linkedin.com/in/tariq-abu-elhamd) [![Quora](https://img.shields.io/badge/Quora-B92B27?style=plastic&logo=quora&logoColor=white)](https://quora.com/profile/Tariq-Mohammed-171) [![X](https://img.shields.io/badge/X-000000?style=plastic&logo=x&logoColor=white)](https://x.com/Tariq_Abulhamd) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=plastic&logo=whatsapp&logoColor=white)](https://wa.me/+201033992100)
 
 ---
 
