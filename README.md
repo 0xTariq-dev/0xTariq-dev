@@ -76,6 +76,6 @@ Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 ### Support My Work
 If you find my work helpful, your support helps me keep building useful projects, sharing knowledge, and occasionally upgrading from debugging mode to coffee mode.
 
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=plastic&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/0xTariq) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=plastic&logo=paypal&logoColor=white)](https://paypal.me/Tariq15)
+<a href="https://buymeacoffee.com/0xTariq"><img src="./profile/buy-me-a-coffee.png" alt="Buy Me a Coffee" height="45"></a> [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=plastic&logo=paypal&logoColor=white)](https://paypal.me/Tariq15)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
