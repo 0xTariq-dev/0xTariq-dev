@@ -9,7 +9,11 @@
 
 
 ### About Me
-Backend-focused software engineer with hands-on experience building and shipping real-world systems using Python and Django.<br><br>I’ve worked on enterprise-grade applications involving workflow automation, API integrations, and compliance systems, with a focus on scalable architecture, reliability, and clean code. I’m comfortable owning backend systems end-to-end, from design to deployment, and collaborating across the stack when needed.<br><br>Interested in backend and platform-focused roles, with a preference for remote opportunities.<br><br>Building scalable backend systems that automate complex business workflows.
+Backend engineer who builds systems that automate real business workflows, from design to production.
+
+- **Freelance (Aug 2025 – present):** built a production access-control middleware for a 9-site workspace operator. It runs on async FastAPI with subsecond access decisions, has been stress-tested past 200 req/s, and keeps its secrets in HashiCorp Vault.
+- **NCEDC (Jan 2025 – Feb 2026):** built an Egyptian Tax Authority integration that processes 2M+ receipts a month with Django, Celery and Redis, and led a team of three on a legal management platform that took about 70% of the department's paper workflows digital.
+- **Lately:** shipping Global Express, a freight dispatch platform with an offline-first driver PWA, in TypeScript, React, Express and PostgreSQL.
 
 Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 
@@ -18,11 +22,6 @@ Open To: Backend, Platform, API Engineering, Remote/Hybrid.
 #### Currently
 - Studying the IBM AI Engineering.
 - Building a personal assistant agent (in the making).
-
-#### Profile Snapshot
-- Location: Cairo, Egypt
-- Availability: Open to opportunities
-- Repositories: 30 public, 7 private
 
 ![](https://komarev.com/ghpvc/?username=0xTariq-dev&style=plastic&color=blue&labelColor=000000) <a href="https://www.github.com/0xTariq-dev" target="_blank" rel="noreferrer"><img src="https://img.shields.io/github/followers/0xTariq-dev?logo=github&style=plastic&color=0C7DBE&labelColor=000000" /></a>
 
